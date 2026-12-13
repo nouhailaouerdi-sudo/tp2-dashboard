@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - Suivi des étudiants</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body class="dashboard">
+
+    <div class="dashboard__layout">
+
+        <!-- Header -->
+        <header class="header">
+            <h1 class="header__titre">Mon Dashboard</h1>
+            <a href="login.html" class="header__logout">
+                Déconnexion
+            </a>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="menu" aria-label="Navigation principale">
+            <a href="dashboard.html" class="menu__lien">Dashboard</a>
+            <a href="#" class="menu__lien">Étudiants</a>
+            <a href="#" class="menu__lien">Inscriptions</a>
+            <a href="#" class="menu__lien">Paramètres</a>
+        </nav>
+
+        <!-- Contenu principal -->
+        <main class="dashboard__main">
+
+            <h2>Vue générale</h2>
+
+            <!-- Statistiques -->
+            <section class="cartes" aria-label="Statistiques">
+
+                <article class="carte">
+                    <h3 class="carte__titre">Étudiants</h3>
+                    <p class="carte__valeur">124</p>
+                </article>
+
+                <article class="carte">
+                    <h3 class="carte__titre">Présence</h3>
+                    <p class="carte__valeur">92 %</p>
+                </article>
+
+                <article class="carte">
+                    <h3 class="carte__titre">Moyenne</h3>
+                    <p class="carte__valeur">13,4</p>
+                </article>
+
+                <article class="carte">
+                    <h3 class="carte__titre">TP rendus</h3>
+                    <p class="carte__valeur">87 %</p>
+                </article>
+
+            </section>
+
+            <!-- Graphiques -->
+            <section class="graphiques" aria-label="Graphiques statistiques">
+
+                <article class="graphique">
+                    <h3>Inscriptions par mois</h3>
+
+                    <div class="graphique__contenu">
+                        <canvas
+                            id="graph-inscriptions"
+                            aria-label="Graphique des inscriptions par mois"
+                            role="img">
+                        </canvas>
+                    </div>
+                </article>
+
+                <article class="graphique">
+                    <h3>Répartition par filière</h3>
+
+                    <div class="graphique__contenu">
+                        <canvas
+                            id="graph-filieres"
+                            aria-label="Graphique de répartition par filière"
+                            role="img">
+                        </canvas>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Tableau -->
+            <section class="tableau">
+
+                <table class="tableau__contenu">
+
+                    <caption>Les 5 dernières inscriptions</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Nom</th>
+                            <th scope="col">E-mail</th>
+                            <th scope="col">Filière</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Ahmed</td>
+                            <td>ahmed@gmail.com</td>
+                            <td>Informatique</td>
+                        </tr>
+
+                        <tr>
+                            <td>Salma</td>
+                            <td>salma@gmail.com</td>
+                            <td>Gestion</td>
+                        </tr>
+
+                        <tr>
+                            <td>Youssef</td>
+                            <td>youssef@gmail.com</td>
+                            <td>Marketing</td>
+                        </tr>
+
+                        <tr>
+                            <td>Imane</td>
+                            <td>imane@gmail.com</td>
+                            <td>Informatique</td>
+                        </tr>
+
+                        <tr>
+                            <td>Omar</td>
+                            <td>omar@gmail.com</td>
+                            <td>Gestion</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
